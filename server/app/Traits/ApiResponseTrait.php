@@ -1,6 +1,6 @@
 <?php
 
-namespace Server\App\Traits;
+namespace App\Traits;
 
 use Illuminate\Http\JsonResponse;
 
