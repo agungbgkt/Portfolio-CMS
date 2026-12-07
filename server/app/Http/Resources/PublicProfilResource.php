@@ -14,6 +14,18 @@ class PublicProfilResource extends JsonResource
      */
     public function toArray(Request $request): array
     {
-        return parent::toArray($request);
+        return [
+            'full_name' => $this->full_name,
+            'headline' => $this->headline,
+            'short_bio' => $this->short_bio,
+            'about_description' => $this->about_description,
+            'avatar_url' => $this->avatar_url,
+            'resume_url' => $this->resume_url,
+            'email_public' => $this->email_public,
+            'phone' => $this->phone,
+            'location' => $this->location,
+            'social_links' => $this->social_links ?? [],
+            'years_of_experience' => $this->years_of_experience,
+        ];
     }
 }
